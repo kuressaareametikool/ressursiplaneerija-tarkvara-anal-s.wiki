@@ -22,10 +22,21 @@ Personalijuht:
 - Loob projekti
 - Projekti ülevaade
 
-Kasutaja tegevus:
+Kasutaja tegevus (Otsingusse sisestatavad andmed):
 - Valib ressursi liigi
 - Valib aja
 - Staaž
 
-Süsteemi reaktsioon:
+Süsteemi reaktsioon (Otsingu tulemus):
  - Nimekiri töötajatest kes on sel ajal vaba
+
+Töötaja ankeedi vaade programmis:
+Nimi: Jüri Juurikas
+Kood: 378504230056
+Osakond: 001
+Oskus: 
+
+
+Töötaja ja osakonna info hoitakse lahus. (Lingitakse töötaja profiiliga)
+Osakond: Joonestajad
+Nimi: 001
