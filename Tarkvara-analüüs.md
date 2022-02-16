@@ -51,3 +51,5 @@ Töötaja ja osakonna info hoitakse lahus. (Lingitakse töötaja profiiliga)
 
 Mitu mitmele suhe (sama aegselt mitu oskust nt. keevitaja ja raua lõikaja)
 - Luuakse vahe tabel (töötaja oskused: Töötaja kood, oskuse kood)
+
+![Untitled Diagram(1)](https://user-images.githubusercontent.com/63167163/154233284-0528f31f-684b-46c2-a22f-e3ac92107aa7.jpg)
