@@ -40,3 +40,6 @@ Oskus:
 Töötaja ja osakonna info hoitakse lahus. (Lingitakse töötaja profiiliga)
 Osakond: Joonestajad
 Nimi: 001
+
+Mitu mitmele suhe (sama aegselt mitu oskust nt. keevitaja ja raua lõikaja)
+- Luuakse vahe tabel (töötaja oskused: Töötaja kood, oskuse kood)
