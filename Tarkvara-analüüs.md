@@ -31,15 +31,15 @@ Süsteemi reaktsioon (Otsingu tulemus):
  - Nimekiri töötajatest kes on sel ajal vaba
 
 Töötaja ankeedi vaade programmis:
-Nimi: Jüri Juurikas
-Kood: 378504230056
-Osakond: 001
-Oskus: 
+- Nimi: Jüri Juurikas
+- Kood: 378504230056
+- Osakond: 001
+- Oskus: 
 
 
 Töötaja ja osakonna info hoitakse lahus. (Lingitakse töötaja profiiliga)
-Osakond: Joonestajad
-Nimi: 001
+- Osakond: Joonestajad
+- Nimi: 001
 
 Mitu mitmele suhe (sama aegselt mitu oskust nt. keevitaja ja raua lõikaja)
 - Luuakse vahe tabel (töötaja oskused: Töötaja kood, oskuse kood)
