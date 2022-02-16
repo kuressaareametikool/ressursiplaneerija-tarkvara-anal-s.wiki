@@ -36,13 +36,6 @@ CRUD - Create / read / update / delete
 
 -----
 
-Personalijuht:
-- Näha vaba ressurssi
-- Broneerib ressurssi
-- Vabastab ressurssi
-- Loob projekti
-- Projekti ülevaade
-
 Kasutaja tegevus (Otsingusse sisestatavad andmed):
 - Valib ressursi liigi
 - Valib aja
