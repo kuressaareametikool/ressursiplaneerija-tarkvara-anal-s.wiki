@@ -20,7 +20,7 @@ Personalijuht:
 - Loob projekti
 - Projekti ülevaade
 
-Kasutaja tag.:
+Kasutaja tegevus:
 - Valib ressursi liigi
 - Valib aja
 - Staaž
