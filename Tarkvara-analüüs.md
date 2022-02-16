@@ -6,6 +6,7 @@
  - Admin - 
 
 CRUD - Create / read / update / delete
+
 (UC) - Use Case diagram
 
 UC.1.22 - Vaba ressursi otsimine
