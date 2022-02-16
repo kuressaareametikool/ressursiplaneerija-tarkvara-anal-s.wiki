@@ -19,6 +19,7 @@
     * Projekti ülevaade 
   * Admin
     * Haldab süsteemi kasutajaid
+
 ![Diagramm](https://user-images.githubusercontent.com/91615781/154233620-5299c480-ca00-454e-abbb-7da446519e4d.jpg)
 
 CRUD - Create / read / update / delete
