@@ -9,7 +9,7 @@
 
   ### Funktsioonid
   * HR
-    * Töötajate halus
+    * Töötajate haldus
     * Puhkuste haldus
     * Kustutab töötaja
     * Oskuste haldus
