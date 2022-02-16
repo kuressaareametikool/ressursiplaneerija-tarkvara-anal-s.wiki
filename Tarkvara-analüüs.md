@@ -6,10 +6,11 @@
  - Admin - 
 
 CRUD - Create / read / update / delete
+(UC) - Use Case diagram
 
+UC.1.22 - Vaba ressursi otsimine
 UC.1.23 - Ressursi broneerimine
 UC.1.24 - Ressursi vabastaine
-UC.1.22 - Vaba ressursi otsimine
 
 -----
 
