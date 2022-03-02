@@ -1,1 +1,1 @@
-Welcome to the ressursiplaneerija-tarkvara-anal-s wiki!
+Welcome to the ressursiplaneerija tarkvara analüüs!
